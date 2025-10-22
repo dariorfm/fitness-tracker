@@ -1,0 +1,245 @@
+# Plantilla de Seguimiento de Nutrición
+
+## Semana del: _______________ al _______________
+
+### Lunes
+
+#### Desayuno
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Almuerzo
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Merienda
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Cena
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Agua
+- Vasos de agua: _______ (Objetivo: 8 vasos/día)
+- Otras bebidas: _____________________
+
+### Martes
+
+#### Desayuno
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Almuerzo
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Merienda
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Cena
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Agua
+- Vasos de agua: _______ (Objetivo: 8 vasos/día)
+- Otras bebidas: _____________________
+
+### Miércoles
+
+#### Desayuno
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Almuerzo
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Merienda
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Cena
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Agua
+- Vasos de agua: _______ (Objetivo: 8 vasos/día)
+- Otras bebidas: _____________________
+
+### Jueves
+
+#### Desayuno
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Almuerzo
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Merienda
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Cena
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Agua
+- Vasos de agua: _______ (Objetivo: 8 vasos/día)
+- Otras bebidas: _____________________
+
+### Viernes
+
+#### Desayuno
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Almuerzo
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Merienda
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Cena
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Agua
+- Vasos de agua: _______ (Objetivo: 8 vasos/día)
+- Otras bebidas: _____________________
+
+### Sábado
+
+#### Desayuno
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Almuerzo
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Merienda
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Cena
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Agua
+- Vasos de agua: _______ (Objetivo: 8 vasos/día)
+- Otras bebidas: _____________________
+
+### Domingo
+
+#### Desayuno
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Almuerzo
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Merienda
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Cena
+- Alimento 1: _____________________ Cantidad: _______
+- Alimento 2: _____________________ Cantidad: _______
+- Alimento 3: _____________________ Cantidad: _______
+- Calorías estimadas: _______
+- Comentarios: _________________________________
+
+#### Agua
+- Vasos de agua: _______ (Objetivo: 8 vasos/día)
+- Otras bebidas: _____________________
+
+### Resumen Semanal
+- Calorías promedio diarias: _______
+- Macronutrientes promedio diarios:
+  - Proteínas: _______ g
+  - Carbohidratos: _______ g
+  - Grasas: _______ g
+- Días que cumplí con el objetivo de agua: _______ de 7
+- Hábitos alimenticios positivos: _________________________________
+- Áreas de mejora: _________________________________
+- Comentarios generales: _________________________________

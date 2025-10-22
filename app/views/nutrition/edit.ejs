@@ -1,0 +1,82 @@
+<h2>Editar Registro de Nutrición</h2>
+
+<form action="/nutrition/edit/<%= nutrition.id %>" method="POST">
+    <div class="form-group">
+        <label for="date">Fecha:</label>
+        <input type="date" id="date" name="date" value="<%= nutrition.date %>" required>
+    </div>
+    
+    <h3>Desayuno</h3>
+    <div class="meal-input">
+        <input type="text" name="breakfast[0][food]" placeholder="Alimento" class="food-input">
+        <input type="text" name="breakfast[0][amount]" placeholder="Cantidad" class="amount-input">
+        <input type="number" name="breakfast[0][calories]" placeholder="Calorías" class="calories-input">
+    </div>
+    
+    <h3>Almuerzo</h3>
+    <div class="meal-input">
+        <input type="text" name="lunch[0][food]" placeholder="Alimento" class="food-input">
+        <input type="text" name="lunch[0][amount]" placeholder="Cantidad" class="amount-input">
+        <input type="number" name="lunch[0][calories]" placeholder="Calorías" class="calories-input">
+    </div>
+    
+    <h3>Merienda</h3>
+    <div class="meal-input">
+        <input type="text" name="snack[0][food]" placeholder="Alimento" class="food-input">
+        <input type="text" name="snack[0][amount]" placeholder="Cantidad" class="amount-input">
+        <input type="number" name="snack[0][calories]" placeholder="Calorías" class="calories-input">
+    </div>
+    
+    <h3>Cena</h3>
+    <div class="meal-input">
+        <input type="text" name="dinner[0][food]" placeholder="Alimento" class="food-input">
+        <input type="text" name="dinner[0][amount]" placeholder="Cantidad" class="amount-input">
+        <input type="number" name="dinner[0][calories]" placeholder="Calorías" class="calories-input">
+    </div>
+    
+    <div class="form-group">
+        <label for="water">Vasos de agua:</label>
+        <input type="number" id="water" name="water" value="<%= nutrition.water %>" min="0" max="20">
+    </div>
+    
+    <div class="form-group">
+        <label for="other_drinks">Otras bebidas:</label>
+        <textarea id="other_drinks" name="other_drinks" rows="2"><%= nutrition.other_drinks %></textarea>
+    </div>
+    
+    <div class="form-group">
+        <label for="comments">Comentarios:</label>
+        <textarea id="comments" name="comments" rows="4"><%= nutrition.comments %></textarea>
+    </div>
+    
+    <button type="submit">Actualizar Registro de Nutrición</button>
+</form>
+
+<style>
+.meal-input {
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    border: 1px solid #eee;
+    border-radius: 3px;
+}
+
+.food-input {
+    width: 40%;
+}
+
+.amount-input {
+    width: 30%;
+}
+
+.calories-input {
+    width: 20%;
+}
+
+.food-input, .amount-input, .calories-input {
+    display: inline-block;
+    margin-right: 1%;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+</style>

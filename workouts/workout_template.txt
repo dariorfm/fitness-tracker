@@ -1,0 +1,87 @@
+# Plantilla de Registro de Entrenamiento Semanal
+
+## Semana del: _______________ al _______________
+
+### Lunes
+**Tipo de entrenamiento:** [Fuerza/Resistencia/Cardio/Flexibilidad/Otro]
+**Duración:** _______
+**Ejercicios realizados:**
+1. _____________________ x _______ (_______ kg)
+2. _____________________ x _______ (_______ kg)
+3. _____________________ x _______ (_______ kg)
+4. _____________________ x _______ (_______ kg)
+
+**Comentarios:** _________________________________
+
+### Martes
+**Tipo de entrenamiento:** [Fuerza/Resistencia/Cardio/Flexibilidad/Otro]
+**Duración:** _______
+**Ejercicios realizados:**
+1. _____________________ x _______ (_______ kg)
+2. _____________________ x _______ (_______ kg)
+3. _____________________ x _______ (_______ kg)
+4. _____________________ x _______ (_______ kg)
+
+**Comentarios:** _________________________________
+
+### Miércoles
+**Tipo de entrenamiento:** [Fuerza/Resistencia/Cardio/Flexibilidad/Otro]
+**Duración:** _______
+**Ejercicios realizados:**
+1. _____________________ x _______ (_______ kg)
+2. _____________________ x _______ (_______ kg)
+3. _____________________ x _______ (_______ kg)
+4. _____________________ x _______ (_______ kg)
+
+**Comentarios:** _________________________________
+
+### Jueves
+**Tipo de entrenamiento:** [Fuerza/Resistencia/Cardio/Flexibilidad/Otro]
+**Duración:** _______
+**Ejercicios realizados:**
+1. _____________________ x _______ (_______ kg)
+2. _____________________ x _______ (_______ kg)
+3. _____________________ x _______ (_______ kg)
+4. _____________________ x _______ (_______ kg)
+
+**Comentarios:** _________________________________
+
+### Viernes
+**Tipo de entrenamiento:** [Fuerza/Resistencia/Cardio/Flexibilidad/Otro]
+**Duración:** _______
+**Ejercicios realizados:**
+1. _____________________ x _______ (_______ kg)
+2. _____________________ x _______ (_______ kg)
+3. _____________________ x _______ (_______ kg)
+4. _____________________ x _______ (_______ kg)
+
+**Comentarios:** _________________________________
+
+### Sábado
+**Tipo de entrenamiento:** [Fuerza/Resistencia/Cardio/Flexibilidad/Otro]
+**Duración:** _______
+**Ejercicios realizados:**
+1. _____________________ x _______ (_______ kg)
+2. _____________________ x _______ (_______ kg)
+3. _____________________ x _______ (_______ kg)
+4. _____________________ x _______ (_______ kg)
+
+**Comentarios:** _________________________________
+
+### Domingo
+**Tipo de entrenamiento:** [Fuerza/Resistencia/Cardio/Flexibilidad/Otro]
+**Duración:** _______
+**Ejercicios realizados:**
+1. _____________________ x _______ (_______ kg)
+2. _____________________ x _______ (_______ kg)
+3. _____________________ x _______ (_______ kg)
+4. _____________________ x _______ (_______ kg)
+
+**Comentarios:** _________________________________
+
+### Resumen Semanal
+- Días entrenados: _______
+- Total de horas de entrenamiento: _______
+- Ejercicio favorito: _______________
+- Dificultad percibida (1-10): _______
+- Mejora/nota importante: _______________

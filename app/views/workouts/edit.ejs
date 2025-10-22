@@ -1,0 +1,62 @@
+<h2>Editar Entrenamiento</h2>
+
+<form action="/workouts/edit/<%= workout.id %>" method="POST">
+    <div class="form-group">
+        <label for="date">Fecha:</label>
+        <input type="date" id="date" name="date" value="<%= workout.date %>" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="type">Tipo de Entrenamiento:</label>
+        <select id="type" name="type" required>
+            <option value="fuerza" <%= workout.type === 'fuerza' ? 'selected' : '' %>>Fuerza</option>
+            <option value="cardio" <%= workout.type === 'cardio' ? 'selected' : '' %>>Cardio</option>
+            <option value="resistencia" <%= workout.type === 'resistencia' ? 'selected' : '' %>>Resistencia</option>
+            <option value="flexibilidad" <%= workout.type === 'flexibilidad' ? 'selected' : '' %>>Flexibilidad</option>
+            <option value="descanso" <%= workout.type === 'descanso' ? 'selected' : '' %>>Descanso Activo</option>
+        </select>
+    </div>
+    
+    <div class="form-group">
+        <label for="duration">Duración (minutos):</label>
+        <input type="number" id="duration" name="duration" value="<%= workout.duration %>" min="1" required>
+    </div>
+    
+    <h3>Ejercicios Realizados</h3>
+    <!-- Aquí irían los ejercicios guardados, parseados desde JSON -->
+    <div class="exercise-input">
+        <label>Ejercicio:</label>
+        <input type="text" name="exercises[0][name]" placeholder="Nombre del ejercicio">
+        <input type="number" name="exercises[0][sets]" placeholder="Series" min="1">
+        <input type="number" name="exercises[0][reps]" placeholder="Repeticiones" min="1">
+        <input type="number" name="exercises[0][weight]" placeholder="Peso (kg)" step="0.5">
+    </div>
+    
+    <div class="form-group">
+        <label for="comments">Comentarios:</label>
+        <textarea id="comments" name="comments" rows="4"><%= workout.comments %></textarea>
+    </div>
+    
+    <button type="submit">Actualizar Entrenamiento</button>
+</form>
+
+<style>
+.exercise-input {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.exercise-input input {
+    width: calc(25% - 0.5rem);
+    display: inline-block;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.exercise-input input:last-child {
+    margin-right: 0;
+}
+</style>

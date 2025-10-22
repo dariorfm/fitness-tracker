@@ -1,0 +1,130 @@
+# Plantilla de Seguimiento de Progreso
+
+## Período: _______________ al _______________
+
+### Información Personal
+- Fecha: _______________
+- Peso: _______ kg
+- Altura: _______ cm
+- IMC: _______
+- Grasa corporal: _______ %
+- Masa muscular: _______ kg
+
+### Mediciones Corporales (cm)
+- Cintura: _______
+- Cadera: _______
+- Pecho: _______
+- Brazo derecho: _______
+- Brazo izquierdo: _______
+- Muslo derecho: _______
+- Muslo izquierdo: _______
+- Pantorrilla derecha: _______
+- Pantorrilla izquierda: _______
+
+### Evaluación de Fuerza
+#### Sentadillas
+- Peso máximo: _______ kg
+- Repeticiones máximas con peso corporal: _______
+- Comentarios: _________________________________
+
+#### Peso muerto
+- Peso máximo: _______ kg
+- Repeticiones máximas con peso corporal: _______
+- Comentarios: _________________________________
+
+#### Press de pecho
+- Peso máximo: _______ kg
+- Repeticiones máximas con peso corporal: _______
+- Comentarios: _________________________________
+
+#### Dominadas
+- Máximo de repeticiones: _______
+- Comentarios: _________________________________
+
+#### Sentadillas búlgaras
+- Peso por pierna: _______ kg
+- Repeticiones máximas: _______
+- Comentarios: _________________________________
+
+### Evaluación de Resistencia
+#### Carrera
+- Distancia: _______ km
+- Tiempo: _______
+- Ritmo promedio: _______ min/km
+- Comentarios: _________________________________
+
+#### Natación
+- Estilos practicados: _____________________
+- Distancia: _______ metros
+- Tiempo: _______
+- Comentarios: _________________________________
+
+#### Bicicleta
+- Distancia: _______ km
+- Tiempo: _______
+- Comentarios: _________________________________
+
+### Evaluación de Flexibilidad
+#### Ángulo de sentadillas con talones juntos
+- Ángulo: _______ grados
+- Comentarios: _________________________________
+
+#### Prueba de tocar punta de los pies
+- Distancia a punta de los dedos: _______ cm
+- Comentarios: _________________________________
+
+#### Rango de movimiento en hombros
+- Comentarios: _________________________________
+
+### Evaluación de Salud General
+#### Nivel de energía (1-10)
+- Nivel: _______
+- Comentarios: _________________________________
+
+#### Calidad del sueño (1-10)
+- Nivel: _______
+- Comentarios: _________________________________
+
+#### Estado de ánimo (1-10)
+- Nivel: _______
+- Comentarios: _________________________________
+
+#### Estrés (1-10)
+- Nivel: _______
+- Comentarios: _________________________________
+
+### Objetivos Alcanzados
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+
+### Próximos Objetivos
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+
+### Comentarios Generales
+_________________________________________________
+_________________________________________________
+_________________________________________________
+
+### Evaluación del Entrenamiento
+- Satisfacción con el entrenamiento (1-10): _______
+- Dificultad percibida (1-10): _______
+- Consistencia (1-10): _______
+- Comentarios: _________________________________
+
+### Evaluación de la Nutrición
+- Adherencia a la dieta (1-10): _______
+- Calidad de los alimentos (1-10): _______
+- Control del apetito (1-10): _______
+- Comentarios: _________________________________
+
+### Fotos
+- [ ] Foto frontal
+- [ ] Foto lateral izquierdo
+- [ ] Foto lateral derecho
+- [ ] Foto posterior
+- Comentarios sobre cambios visibles: _________________________________
